@@ -51,7 +51,7 @@
 ## 📦 Installation
 
 ```bash
-go get -u github.com/enetx/surf
+go install github.com/enetx/surf@latest
 ```
 
 **Required Go version:** 1.24+
